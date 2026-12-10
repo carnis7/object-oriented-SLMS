@@ -132,3 +132,39 @@ END FOR
 </pre>
 
 <hr>
+
+<h2><b>Requirements:</b></h2>
+
+<h3><b>Functional requirements</b></h3>
+
+<p><i>FR01 Add book</i> – A librarian can add a book with a unique ID. (TC01)</p>
+<p><i>FR02 Remove book</i> – A librarian can remove a book that is not on loan or reserved. (TC17)</p>
+<p><i>FR03 Add member</i> – A librarian can add a member with a unique ID and a password of at least 6 characters. (TC02, TC03)</p>
+<p><i>FR04 Login</i> – Users log in with an ID and password and see the menu for their role. (TC04, TC05, MT08)</p>
+<p><i>FR05 View catalogue</i> – Anyone can see every book and whether it is available. (MT05)</p>
+<p><i>FR06 Search</i> – Anyone can search for a book by ID or title. (TC18)</p>
+<p><i>FR07 Borrow book</i> – A member can borrow an available book and is given a due date. (TC06, TC07, TC09)</p>
+<p><i>FR08 Loan limit</i> – A member can borrow up to 5 books at once. (TC10)</p>
+<p><i>FR09 Overdue block</i> – A member with an overdue book cannot borrow another. (TC14)</p>
+<p><i>FR10 Reference books</i> – Reference books cannot be borrowed or reserved. (TC08)</p>
+<p><i>FR11 Return book</i> – A member can only return their own books and pays a fine if late. (TC11, TC12, TC13)</p>
+<p><i>FR12 Reserve book</i> – A member can reserve a book that is on loan, and reservations are served in order. (TC15, TC16)</p>
+<p><i>FR13 My loans</i> – A member can see their loans and due dates. (MT06)</p>
+<p><i>FR14 Overdue report</i> – A librarian can see all overdue books, who has them and the fine owed. (TC13, MT07)</p>
+<p><i>FR15 Transaction history</i> – Every borrow, return and reservation is recorded. (TC19)</p>
+<p><i>FR16 Change date</i> – A librarian can move the date forward to test due dates and fines. (TC13, TC20, MT07)</p>
+
+<hr>
+
+<h3><b>Non-functional requirements</b></h3>
+
+<p><i>NFR01 Security</i> – Passwords are stored as a hash, never as plain text. (TC04, MT04)</p>
+<p><i>NFR02 Robustness</i> – Wrong input never crashes the program. (MT01, MT02, MT03)</p>
+<p><i>NFR03 Maintainability</i> – Each class has its own header and source file. (Code review)</p>
+<p><i>NFR04 Testability</i> – The main logic can be tested automatically. (TC01–TC20)</p>
+<p><i>NFR05 Portability</i> – The code uses standard C++17 and compiles with no warnings. (Build log)</p>
+<p><i>NFR06 Usability</i> – Error messages explain what went wrong. (MT01–MT04)</p>
+<p><i>NFR07 Reliability</i> – No memory is leaked. (Code review)</p>
+<p><i>NFR08 Performance</i> – Every action responds instantly. (MT05)</p>
+
+<hr>
